@@ -1,9 +1,10 @@
 ## 使用方法
 
-- 起動に必要なBIOSやフォント等のファイルは Android の /sdcard/Download/emulator/（機種名）+ROM/ に配置します
-- フロッピーのイメージファイルは Android の /sdcard/Download/emulator/（機種名）+ROM/DISK に配置します
-- テープのイメージファイルは Android の /sdcard/Download/emulator/（機種名）+ROM/TAPE に配置します
+- 起動に必要なBIOSやフォント等のファイルは Android の /sdcard/Download/emulator/機種名ROM/ に配置します
+- フロッピーのイメージファイルは Android の /sdcard/Download/emulator/機種名ROM/DISK に配置します
+- テープのイメージファイルは Android の /sdcard/Download/emulator/機種名ROM/TAPE に配置します
 - 機種名にはエミュレータ名から記号を抜き小文字にしたものがはいります、X1turboZ なら /sdcard/Download/emulator/x1turbozROM/ になります
+- 機種名は[機種別動作確認状況](機種別動作確認状況)を参照してください
 
 ## 不具合が発生した時は
 
