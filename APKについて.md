@@ -5,6 +5,7 @@
 - テープのイメージファイルは Android の /sdcard/Download/emulator/機種名ROM/TAPE に配置します
 - 機種名にはエミュレータ名から記号を抜き小文字にしたものがはいります、X1turboZ なら /sdcard/Download/emulator/x1turbozROM/ になります
 - 機種名は[機種別動作確認状況](機種別動作確認状況)を参照してください
+- エミュレータを動作させるための ROM や FONT は実機のものをお使いいただくか、互換 ROM/FONT をご利用ください、互換 ROM/FONT 情報は[Emulator-BIOS-FONT-Info](https://github.com/medamap/Emulator-BIOS-FONT-Info)にあります
 
 ## 不具合が発生した時は
 
