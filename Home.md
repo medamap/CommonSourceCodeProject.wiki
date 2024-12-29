@@ -38,8 +38,8 @@
       - ![image](https://github.com/user-attachments/assets/ad6646c4-e47f-4fd3-9b0c-a85281dd7d2a)
    1. System Image で Nougat を選択し Next をクリック
       - ![image](https://github.com/user-attachments/assets/6fadfee1-855d-4eb9-9b4a-742912c74705)
-   1. Finish をクリック
-      - ![image](https://github.com/user-attachments/assets/2902f04c-8934-48e2-a19c-3941a26de945)
+   1. Graphics を Hardware に変更して Finish をクリック
+      - ![image](https://github.com/user-attachments/assets/152b3d37-a8cb-421a-8903-f745a8c9ea83)
    1. Device Manager の CSCP API 24 の再生ボタン（▷）をクリックして仮想デバイスを起動する
       - ![image](https://github.com/user-attachments/assets/26246836-cac1-4e0d-a186-db6f91938af0)
    1. Ctrl+Alt+S で設定ウインドウを開き Build,Execution,Deployment → Build Tools → Gradele をクリック
